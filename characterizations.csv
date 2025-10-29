@@ -1,0 +1,4 @@
+Name,Vertices,Diameter,Edges,Is connected,Average path length,Global Clustering coefficient
+bison_dominance,26,4,314,True,1.5707692307692307,0.7887396694214877
+dairy_cattle_dominance,20,5,133,True,2.0921052631578947,0.6872803935347858
+japanese_macaques_dominance,38,10,518,True,2.7852062588904696,0.7477029096477794
